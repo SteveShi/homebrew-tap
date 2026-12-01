@@ -1,6 +1,6 @@
 cask "macssh" do
-  version "2.4.4"
-  sha256 "c67611a3530dbb9948f316f3d1724df8062b53213d2a499700f2241c0a59c9fc"
+  version "2.4.5"
+  sha256 "858a254dcefea4de1cd18093c194eeeba7d915c6e8267a29d4b16e1411e5bbbf"
 
   url "https://github.com/SteveShi/MacSSH/releases/download/v#{version}/MacSSH-#{version}-arm64.dmg"
   name "MacSSH"
