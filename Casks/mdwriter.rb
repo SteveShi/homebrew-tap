@@ -1,6 +1,6 @@
 cask "mdwriter" do
-  version "4.0.1"
-  sha256 "ab9a254d0431f39f913eccf3608cea72512a80754e076c7bf4739bd6b3feaea3"
+  version "4.5.0"
+  sha256 "0920333324a7f6238ab7b10642d471160028e6868c78efbe8f29702d48156607"
 
   url "https://github.com/SteveShi/MDWriter/releases/download/v#{version}/MDWriter-#{version}-universal.dmg"
   name "MDWriter"
