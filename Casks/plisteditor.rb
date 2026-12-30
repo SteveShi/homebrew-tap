@@ -1,6 +1,6 @@
 cask "plisteditor" do
-  version "1.1.6"
-  sha256 "0d3933c74e5dd2453253732e726ef1470d67bf4ab726a262d461b8ab62eb1410" # TODO: update with the v#{version} release DMG checksum
+  version "1.2.0"
+  sha256 "7028227f16fcbefa92decc44758ed49b9b4b1770d271bb1c1d1ff6a350997970" # TODO: update with the v#{version} release DMG checksum
 
   url "https://github.com/SteveShi/PlistEditor/releases/download/v#{version}/PlistEditor-#{version}-universal.dmg"
   name "PlistEditor"
