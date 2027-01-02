@@ -1,6 +1,6 @@
 cask "inkies" do
-  version "2.0.3"
-  sha256 "66fc7b4b3559b52d8b0220f3a5b42385cfeda74087203a83388b6d7fe86860c8"
+  version "2.1.0"
+  sha256 "8e886c9903cdf84306244eae9358e99bc308db5b71b2f8a8db36d0d0547890b4"
 
   url "https://github.com/SteveShi/inkies/releases/download/v#{version}/inkies-#{version}-universal.dmg"
   name "Inkies"
