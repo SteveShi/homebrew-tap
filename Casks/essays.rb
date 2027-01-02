@@ -1,6 +1,6 @@
 cask "essays" do
-  version "3.1.1"
-  sha256 "3ad571cd15031818dcc23ffc4da7ae137beb7dad818119601e8106226d6df569"
+  version "3.1.2"
+  sha256 "4fc0b84c0eecd27f5bc7f608a0879f730460b94f51192ab0ef7b34268a637aae"
 
   url "https://github.com/SteveShi/Essays/releases/download/v#{version}/Essays-#{version}-universal.dmg"
   name "Essays"
